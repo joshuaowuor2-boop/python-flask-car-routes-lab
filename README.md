@@ -4,12 +4,24 @@
 
 ## Overview
 
-Now it is time for you to build your own routes!
+A small Flask API for the fictional car company **Flatiron Cars**. It exposes:
 
-You are building routes for a car company database. You will need to build:
+- A **default route** (`/`) that introduces the company
+- A **model route** (`/<model>`) that reports whether a given car model is in the company's fleet
 
-- A **default route** introducing the company
-- A **model-specific route** for requesting information on a car model
+### Example usage
+
+```
+GET /            -> "Welcome to Flatiron Cars"
+GET /Crossroads   -> "Flatiron Crossroads is in our fleet!"
+GET /NotACar      -> "No models called NotACar exists in our catalog"
+```
+
+The known fleet is defined in `server/app.py` as `existing_models = ['Beedle', 'Crossroads', 'M2', 'Panique']`.
+
+### Screenshot
+
+> _Add a screenshot of the running app (e.g. `/` or `/Crossroads` open in your browser) here, e.g. `![Flatiron Cars in the browser](./screenshot.png)`._
 
 ---
 
