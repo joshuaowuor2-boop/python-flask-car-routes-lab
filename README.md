@@ -2,6 +2,8 @@
 
 ---
 
+> Looking for the **Inventory Management System** (Summative Lab: Flask CRUD API, OpenFoodFacts integration, CLI, and tests)? See [`inventory_app/README.md`](inventory_app/README.md).
+
 ## Overview
 
 A small Flask API for the fictional car company **Flatiron Cars**. It exposes:
